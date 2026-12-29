@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "AtomicXCore Live API Example",
+  "dependencies": {
+    "@tencentcloud/atomicxcore": "5.3.6",
+    "@tencentcloud/liteavsdk_professional": "13.5.9128"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "color": [
+    { "name": "live_start_background", "value": "#FFFFFF" },
+    { "name": "background", "value": "#F3F5F8" },
+    { "name": "navigation_title", "value": "#202C42" },
+    { "name": "title", "value": "#243149" },
+    { "name": "secondary", "value": "#637189" },
+    { "name": "icon_background", "value": "#EFF4FC" },
+    { "name": "border", "value": "#E7EBF2" },
+    { "name": "separator", "value": "#EDF0F5" },
+    { "name": "panel", "value": "#BFFFFFFF" }
+  ]
+}
