@@ -1,0 +1,38 @@
+# DevEco Studio and local settings
+.idea/
+.preview/
+.appanalyzer/
+.clangd
+.clang-tidy
+local.properties
+*.local.json
+.DS_Store
+
+# Dependencies and build caches
+oh_modules/
+node_modules/
+.hvigor/
+.cxx/
+build/
+
+# Local signing configuration and credentials
+.sign/
+signing.local.json
+*.cer
+*.p7b
+*.p12
+*.pfx
+*.key
+*.keystore
+*.jks
+
+# HarmonyOS packages
+*.hap
+*.app
+*.har
+*.hsp
+
+# Test outputs and logs
+.test/
+coverage/
+*.log
